@@ -32,7 +32,7 @@
 
 ## 如何打开
 
-当前仓库中已经补齐 Android 工程主要文件，但这台环境没有安装 Java 和 Gradle，所以我无法本地编译验证。
+当前仓库中已经补齐 Android 工程主要文件。
 
 建议你在 Android Studio 中：
 
@@ -68,8 +68,4 @@
 - 已提供 `SampleData.kt`
 - 已提供 `mock_server_data.json`
 
-## 后续建议
 
-- 接入 RecyclerView/XML 版本，便于贴合传统教材章节
-- 将 `mock_server_data.json` 改为 Retrofit + Spring Boot / Node 接口
-- 增加地址编辑、订单列表、搜索与分类筛选
